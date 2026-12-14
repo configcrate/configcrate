@@ -4,15 +4,25 @@
 
 We analyze developer experience of popular CLI tools and share practical configuration guides.
 
+## Start here
+
+- [How to Fix GitHub Actions "Repository Access Blocked"](https://configcrate.com/fix-github-actions-repository-access-blocked.html)
+- [Fix a Playwright Strict Mode Violation by Finding the Duplicate](https://configcrate.com/fix-playwright-strict-mode-violation.html)
+- [How to Fix Git "Remote origin already exists"](https://configcrate.com/fix-git-remote-origin-already-exists.html)
+
 ## Projects
 
 | Project | Description |
 |---------|-------------|
 | [neon-snake](https://github.com/configcrate/neon-snake) | Retro snake game with neon cyberpunk colors in your terminal |
+| [gha-dependency-check](https://github.com/configcrate/gha-dependency-check) | Find blocked/broken GitHub Actions dependencies |
+| [schedule-lens](https://github.com/configcrate/schedule-lens) | Audit scheduled jobs on one timeline |
+| [mcp-runtime-check](https://github.com/configcrate/mcp-runtime-check) | Diagnose MCP configs with real startup checks |
+| [codex-titlebar-meter](https://github.com/configcrate/codex-titlebar-meter) | Live Codex quota in the title bar |
 
 ## Website
 
-Visit [configcrate.com](https://configcrate.com) for DX analysis articles on tools like:
+Visit [configcrate.com](https://configcrate.com/) for DX analysis articles on tools like:
 
 - **ripgrep** (9.25/10) - The search tool that makes grep feel slow
 - **hyperfine** (9.25/10) - The benchmarking tool that makes you trust your measurements
